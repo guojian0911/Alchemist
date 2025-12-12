@@ -1,0 +1,5 @@
+{
+  "name": "ExamAlchemist - AI Diagnostic Tutor",
+  "description": "Upload exams, diagnose weaknesses, and generate targeted practice via Gemini AI.",
+  "requestFramePermissions": []
+}
